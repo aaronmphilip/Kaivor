@@ -17,8 +17,6 @@ For a first test, ask it to open an app you can see on a spare device. Check the
 
 [Full guide](./KAIVOR_GUIDE.md) · [Platform capabilities](./PLATFORM_CAPABILITIES.md) · [Skill format](./SKILL_SPEC.md)
 
-The hardest part is knowing when a task is really finished. I’d prioritize checking the result after each action and stopping when a screen changes unexpectedly.
-
 ## Resume from a clean laptop
 
 1. Install **Android Studio** (stable channel) from the official Android developer website.
